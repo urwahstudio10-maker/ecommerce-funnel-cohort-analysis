@@ -1,0 +1,6 @@
+step_order,step,sessions
+1,Visit,40000
+2,Product view,23883
+3,Add to cart,7062
+4,Checkout,3979
+5,Purchase,2314
