@@ -1,0 +1,9 @@
+metric,value
+control_conv_pct,53.486
+variant_conv_pct,62.711
+abs_lift_pts,9.225
+rel_lift_pct,17.2475
+ci_low_pts,6.1715
+ci_high_pts,12.2786
+z,5.8976
+p_value,0.0

@@ -1,0 +1,6 @@
+,sessions,step_conversion_pct,overall_conversion_pct,drop_off
+visit,40000,,100.0,0
+product_view,23883,59.7,59.71,16117
+add_to_cart,7062,29.6,17.66,16821
+checkout,3979,56.3,9.95,3083
+purchase,2314,58.2,5.78,1665
