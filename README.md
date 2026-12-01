@@ -21,6 +21,12 @@ This project combines three core product and marketing analytics techniques on o
 | One-page checkout lift | **+17.2% relative** (+9.2 pts), p < 0.001 |
 | Orders from repeat customers | 44.5% |
 
+## 📊 Power BI dashboard
+
+![Power BI dashboard](powerbi/ecommerce_dashboard.png)
+
+An interactive Power BI report with KPI cards, a funnel visual, conversion by channel and device, the A/B test result, and channel and device slicers. The `.pbix` file, DAX measures and notes are in [`powerbi/`](powerbi/).
+
 ## 1. Funnel analysis
 
 ![Funnel](images/funnel.png)
@@ -75,6 +81,7 @@ This project combines three core product and marketing analytics techniques on o
 │   └── orders.csv     # 22,000 orders for cohort analysis
 ├── results/           # funnel, conversion-by-segment, A/B test and cohort tables (CSV)
 ├── images/            # charts
+├── powerbi/           # Power BI dashboard (.pbix), datasets, DAX, screenshot
 └── src/
     ├── generate_data.py
     └── analysis.py    # funnel, z-test with CI, cohort retention heatmap
@@ -90,7 +97,7 @@ python src/analysis.py
 
 ## Tools
 
-Python · pandas · NumPy · SciPy (hypothesis testing) · Matplotlib
+Python · pandas · NumPy · SciPy (hypothesis testing) · Matplotlib · Power BI (DAX)
 
 ---
 👤 **Urwah Altaf**, Data Analyst · [LinkedIn](https://www.linkedin.com/in/urwah-altaf)
